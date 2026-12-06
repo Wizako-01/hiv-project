@@ -1,2 +1,3 @@
-# hiv-project
-An explainable machine learning study investigating the prediction of suboptimal antiretroviral therapy (ART) adherence among people living with HIV.
+An explainable machine learning study investigating the prediction of suboptimal antiretroviral therapy (ART) adherence among people living with HIV. Using routinely collected clinical, demographic, and healthcare delivery data, this project develops and compares Logistic Regression, Random Forest, and XGBoost models. Model performance is evaluated using ROC-AUC, PR-AUC, sensitivity, specificity, precision, and F1-score. Permutation feature importance and SHAP are employed to interpret model predictions and identify influential factors associated with adherence classification.
+
+Key focus areas: HIV care, ART adherence, clinical machine learning, XGBoost, explainable AI (SHAP), healthcare delivery, and predictive modelling
